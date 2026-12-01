@@ -10,8 +10,6 @@ for _n in file.readlines():
     else:
         values[n] = 1
 
-print(values)
-
 test = list(values.items())
 test.sort(key=lambda x: x[1], reverse=True)
 test = test[:3]

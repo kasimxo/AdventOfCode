@@ -103,17 +103,14 @@ for initial_node in initial_nodes:
 print(distances) # Con esto ya tengo la distancia manhattan entre cada uno de los nodos y el target
 # Ahora tengo que calcular coordenadas
 
-
 candidates = []
 # Wait, es posible que esté confundiendo algún signo?
 # No debería, la distancia manhattan es un absoluto, no tiene signo en este caso
 for (k, v) in distances:
     _coords = NODES_COORDS[k]
-    # print("\n", k, " ", _coords, sep="")
     pos = set()
     for x in range(0, v +1):
         y = v - x
-        # print(x, y)
         pos.add(f"{_coords[0] + x},{_coords[1] + y}")
         pos.add(f"{_coords[0] - x},{_coords[1] - y}")
         pos.add(f"{_coords[0] + x},{_coords[1] - y}")
@@ -125,10 +122,7 @@ for i in range(0, len(candidates)):
     print(f"Candidate {i} length: {len(candidates[i])}")
     a = [*candidates[i]]
     a.sort()
-    # print(a)
-
-# print(candidates)
-
+    
 inter = candidates[0]
 
 for candidate in candidates:
@@ -137,29 +131,3 @@ for candidate in candidates:
 final = [*inter]
 final.sort()
 print(f"Target node: {TARGET_NODE}, coords: {final}")
-
-# Lista de coords candidatas:
-"""
-'29,36', <- no
-
-'30,37', <- no
-'31,38', 
-'32,39', 
-'33,40', 
-'34,41', 
-'35,42', 
-'36,43', 
-'37,44', 
-'38,45', 
-'39,46', 
-'40,47', <- wtf, no es
-'41,48', 
-'42,49', 
-'43,50', 
-'44,51', 
-'45,52', 
-'46,53', 
-'47,54'
-
-
-"""

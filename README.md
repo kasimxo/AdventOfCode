@@ -2,7 +2,7 @@
 
 Progress:<br/>
 
-![](https://img.shields.io/badge/Total%20⭐-307-yellow)
+![](https://img.shields.io/badge/Total%20⭐-308-yellow)
 
 Completed years:
 
